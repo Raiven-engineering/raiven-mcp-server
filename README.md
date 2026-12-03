@@ -59,7 +59,7 @@ Email content is written by other people, such as suppliers. Raiven MCP marks it
 ## Your data
 
 - Tool results go to the AI app you connected, and are handled under that app's terms.
-- Raiven keeps logs of tool calls for **[PLACEHOLDER: log retention period]**.
+- Raiven keeps logs of tool calls for **365 days**.
 - To disconnect Cursor, open **Customize** in Cursor, find the Raiven server and log out. Cloud Agents keep a separate sign-in: log out on the server's Cloud row too.
 - Log out of Raiven in each AI app you connected. For additional support, email support@raiven.com.
 
