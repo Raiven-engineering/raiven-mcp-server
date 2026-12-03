@@ -10,7 +10,7 @@
   "homepage": "https://www.raiven.com",
   "repository": "https://github.com/Raiven-engineering/raiven-mcp-server",
   "license": "MIT",
-  "logo": "assets/logo.png",
+  "logo": "assets/logo.svg",
   "keywords": ["raiven", "procurement", "product-sourcing", "rfq", "quotes", "suppliers", "mcp"],
   "category": "integrations",
   "tags": ["mcp", "procurement"],
