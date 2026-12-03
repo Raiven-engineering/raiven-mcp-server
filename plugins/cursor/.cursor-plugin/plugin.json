@@ -2,7 +2,7 @@
   "name": "raiven",
   "displayName": "Raiven",
   "version": "1.0.0",
-  "description": "Work with your Raiven requests, quotes, suppliers and RFQs. Sign in with your Raiven login.",
+  "description": "Run procurement and purchasing workflows in Raiven—source products, manage catalogs and suppliers, send RFQs, and compare quotes.",
   "author": {
     "name": "Raiven",
     "email": "support@raiven.com"
