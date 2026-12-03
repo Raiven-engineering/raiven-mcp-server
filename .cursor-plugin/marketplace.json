@@ -5,13 +5,13 @@
     "email": "support@raiven.com"
   },
   "metadata": {
-    "description": "Raiven procurement tools for Cursor."
+    "description": "Run procurement and purchasing workflows in Raiven—source products, manage catalogs and suppliers, send RFQs, and compare quotes."
   },
   "plugins": [
     {
       "name": "raiven",
       "source": "plugins/cursor",
-      "description": "Work with your Raiven requests, quotes, suppliers and RFQs. Sign in with your Raiven login."
+      "description": "Run procurement and purchasing workflows in Raiven—source products, manage catalogs and suppliers, send RFQs, and compare quotes."
     }
   ]
 }
