@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Raiven](https://www.raiven.com) through Raiven's hosted MCP server at `https://mcp.raiven.com/mcp`.
 
-Read your Raiven requests, quotes, suppliers, quote comparisons, purchase orders, catalog and inbox, and create and edit RFQs, as your signed-in Raiven user, inside your organization and active branch.
+Read your Raiven requests, quotes, suppliers, quote comparisons, purchase orders, catalog and inbox, and create and edit RFQs, catalog parts, branch suppliers and supplier contacts, as your signed-in Raiven user, inside your organization and active branch.
 
 ## Install
 
@@ -17,7 +17,7 @@ When Cursor first connects, it opens Raiven's sign-in page. Enter your Raiven em
 | Permission | What it allows |
 | --- | --- |
 | `raiven:read` | View requests, quotes, suppliers, comparisons, purchase orders and the catalog. |
-| `raiven:write` | Create and edit RFQs, branch suppliers and supplier contacts, and prepare RFQ emails. |
+| `raiven:write` | Create and edit RFQs, catalog parts, branch suppliers and supplier contacts, and prepare RFQ emails. |
 | `raiven:send` | Send prepared RFQ emails to suppliers. |
 | `raiven:mail` | Read your Raiven inbox. |
 | `offline_access` | Stay signed in between sessions. |

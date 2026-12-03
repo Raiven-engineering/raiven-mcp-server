@@ -1,6 +1,6 @@
 # Raiven MCP
 
-Raiven MCP lets AI apps work with your [Raiven](https://www.raiven.com) account. An AI app connected to Raiven MCP can read your requests, quotes, suppliers, quote comparisons, purchase orders, catalog and Raiven inbox, and can create and edit RFQs. It acts as you, inside your organization and your active branch, with the same permissions you have in the Raiven portal.
+Raiven MCP lets AI apps work with your [Raiven](https://www.raiven.com) account. An AI app connected to Raiven MCP can read your requests, quotes, suppliers, quote comparisons, purchase orders, catalog and Raiven inbox, and can create and edit RFQs, catalog parts, branch suppliers and supplier contacts. It acts as you, inside your organization and your active branch, with the same permissions you have in the Raiven portal.
 
 This repository holds the Cursor plugin and its listing files. The Raiven MCP server is hosted by Raiven at `https://mcp.raiven.com/mcp`; its source code isn't public.
 
@@ -32,7 +32,7 @@ Cursor asks for these permissions:
 | Permission | What it allows |
 | --- | --- |
 | `raiven:read` | View your requests, quotes, quote suppliers and contacts, quote comparisons, purchase orders, catalogs and branch suppliers. |
-| `raiven:write` | Create and edit RFQs, choose an RFQ's suppliers, add branch suppliers, add, edit and remove supplier contacts, and prepare RFQ emails. |
+| `raiven:write` | Create and edit RFQs and catalog parts, choose an RFQ's suppliers, add branch suppliers, add, edit and remove supplier contacts, and prepare RFQ emails. |
 | `raiven:send` | Send prepared RFQ emails to suppliers. |
 | `raiven:mail` | Read the email threads, messages and attachments in your Raiven inbox. |
 | `offline_access` | Stay signed in, so you don't have to sign in again every time access expires. |
@@ -50,7 +50,7 @@ Sending RFQ emails to suppliers needs the `raiven:send` permission. If your sign
 | Permission | Tools |
 | --- | --- |
 | `raiven:read` | `raiven_get_current_user`, `raiven_list_requests`, `raiven_get_request`, `raiven_list_quotes`, `raiven_get_quote`, `raiven_get_quote_suppliers`, `raiven_get_quote_supplier_contacts`, `raiven_get_quote_comparison`, `raiven_get_quote_purchase_orders`, `raiven_list_catalogs`, `raiven_search_catalog_parts`, `raiven_list_branch_suppliers` |
-| `raiven:write` | `raiven_create_rfq`, `raiven_update_rfq`, `raiven_set_rfq_suppliers`, `raiven_prepare_rfq_emails`, `raiven_create_branch_supplier`, `raiven_create_supplier_contact`, `raiven_update_supplier_contact`, `raiven_delete_supplier_contact` |
+| `raiven:write` | `raiven_create_rfq`, `raiven_update_rfq`, `raiven_set_rfq_suppliers`, `raiven_prepare_rfq_emails`, `raiven_create_catalog_part`, `raiven_update_catalog_part`, `raiven_create_branch_supplier`, `raiven_create_supplier_contact`, `raiven_update_supplier_contact`, `raiven_delete_supplier_contact` |
 | `raiven:send` | `raiven_send_rfq_emails` |
 | `raiven:mail` | `raiven_list_email_threads`, `raiven_get_email_thread`, `raiven_get_email_message`, `raiven_get_email_attachment` |
 
