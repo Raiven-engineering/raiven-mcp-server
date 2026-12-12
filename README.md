@@ -2,7 +2,7 @@
 
 Raiven MCP lets AI apps work with your [Raiven](https://www.raiven.com) account. An AI app connected to Raiven MCP can read your requests, quotes, suppliers, quote comparisons, purchase orders, catalog and Raiven inbox, and can create and edit RFQs, catalog parts, branch suppliers and supplier contacts. It acts as you, inside your organization and your active branch, with the same permissions you have in the Raiven portal.
 
-This repository holds the Cursor plugin and its listing files. The Raiven MCP server is hosted by Raiven at `https://mcp.raiven.com/mcp`; its source code isn't public.
+This repository holds setup documentation for connecting AI apps to Raiven MCP, along with the Cursor plugin and its listing files. The Raiven MCP server is hosted by Raiven at `https://mcp.raiven.com/mcp`; its source code isn't public.
 
 ## Who can use it
 
@@ -18,16 +18,28 @@ Pick one:
 
 Cursor shows the server as `plugin-raiven-raiven` when it asks you to approve a tool call.
 
+## Connect in Claude
+
+Raiven works across **Claude Cowork**, **claude.ai**, **Claude Desktop**, and **Claude mobile** as a custom remote connector:
+
+- **Server URL:** `https://mcp.raiven.com/mcp`
+- **Sign-in method:** **OAuth → Your own OAuth client** (not CIMD or automatic registration)
+- **Client ID:** `LgCROOUjSeGFmhmnpagwQgDc5ufuJgTP` (public PKCE client; leave **Client Secret** blank and **Sign in when needed** off)
+
+Add it under **Customize → Connectors → Add custom connector** on Pro, Max, or Ultra, or have an Organization Owner add it once under **Organization settings → Connectors → Add → Custom → Web** on Team or Enterprise (then each member selects **Connect**). Claude custom connector auth settings can't be edited in place later; remove and re-add the connector if you need to change them.
+
+See the [Claude setup guide](docs/claude.md) for full step-by-step instructions.
+
 ## Signing in
 
-The first time Cursor connects, it opens Raiven's sign-in page in your browser:
+The first time your AI app connects, it opens Raiven's sign-in page in your browser:
 
 1. Enter your Raiven email address and the code Raiven emails you.
-2. Review the consent screen, which lists what Cursor is asking to do, and approve it.
+2. Review the consent screen, which lists what the app is asking to do, and approve it.
 
-Cursor then stays signed in and renews access on its own. Cursor never sees your Raiven portal session; it gets a token that only works with Raiven MCP.
+The app then stays signed in and renews access on its own. It never sees your Raiven portal session; it gets a token that only works with Raiven MCP.
 
-Cursor asks for these permissions:
+Raiven MCP uses these permissions:
 
 | Permission | What it allows |
 | --- | --- |
@@ -61,6 +73,7 @@ Email content is written by other people, such as suppliers. Raiven MCP marks it
 - Tool results go to the AI app you connected, and are handled under that app's terms.
 - Raiven keeps logs of tool calls for **up to 365 days**.
 - To disconnect Cursor, open **Customize** in Cursor, find the Raiven server and log out. Cloud Agents keep a separate sign-in: log out on the server's Cloud row too.
+- To disconnect Claude, open **Customize → Connectors** in Claude, select **Raiven**, and disconnect it.
 - Log out of Raiven in each AI app you connected. For additional support, email support@raiven.com.
 
 See Raiven's [privacy policy](https://www.raiven.com/privacy-policy) and [terms of use](https://www.raiven.com/terms-of-use).
